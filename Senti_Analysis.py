@@ -3,7 +3,7 @@ import requests
 api_url =  "https://api-inference.huggingface.co/models/distilbert-base-uncased"
 
 headers = {
-    "Authorization": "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"
+    "Authorization": "HF_API_KEY"
 }
 
 text = "This movie was great!"
